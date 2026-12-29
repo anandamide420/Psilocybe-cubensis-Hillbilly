@@ -1,0 +1,18 @@
+metric	value
+sequences	54
+total	46006761
+ungapped	45760909
+N	245852
+gaps	33
+largest	4843551
+N50	(3322449, 6)
+N90	(2735425, 12)
+GC	46.11
+chr_total	44485820
+chrM	173722
+unplaced_n	40
+unplaced_bp	1347219
+N50_bp	3322449
+L50	6
+N90_bp	2735425
+L90	12

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Psilocybe cubensis strain Hillbilly genome — assembly report</title>
+<meta name="description" content="Genome assembly report for Psilocybe cubensis strain Hillbilly: 46.01 Mb in 54 sequences, 13 chromosome scaffolds, scaffold N50 3.32 Mb, ITS identical to the P. cubensis holotype PQ315827.1, psilocybin cluster on chr10, and synteny with the P. cubensis Penis Envy reference, P. ochraceocentrata and P. natalensis.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Medicinal Genomics">
+<link rel="canonical" href="https://anandamide420.github.io/Psilocybe-cubensis-Hillbilly/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Medicinal Genomics genome reports">
+<meta property="og:title" content="Psilocybe cubensis strain Hillbilly genome — assembly report">
+<meta property="og:description" content="Genome assembly of Psilocybe cubensis strain Hillbilly: 46.01 Mb, 13 chromosome scaffolds, ITS barcode, psilocybin cluster and whole-genome synteny.">
+<meta property="og:url" content="https://anandamide420.github.io/Psilocybe-cubensis-Hillbilly/">
+<meta property="og:image" content="https://anandamide420.github.io/Psilocybe-cubensis-Hillbilly/figures/hero_karyotype.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Psilocybe cubensis strain Hillbilly genome — assembly report">
+<meta name="twitter:image" content="https://anandamide420.github.io/Psilocybe-cubensis-Hillbilly/figures/hero_karyotype.png">
+<link rel="icon" href="assets/mg_logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dataset","name":"Psilocybe cubensis strain Hillbilly genome assembly","description":"Genome assembly report for Psilocybe cubensis strain Hillbilly.","url":"https://anandamide420.github.io/Psilocybe-cubensis-Hillbilly/","creator":{"@type":"Organization","name":"Medicinal Genomics"},"keywords":["Psilocybe cubensis","Hillbilly","genome assembly","ITS","psilocybin cluster","synteny"]}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#f6f7f5;--card:#fff;--ink:#16211b;--muted:#5c6b62;--line:#e1e6e1;--brand:#1c8f61;--brand-ink:#0f5c3e;--wash:#eef6f1;--warn:#fff7e6;--warn-line:#f0c36d}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1210;--card:#151b18;--ink:#e8efe9;--muted:#98a89e;--line:#243029;--brand:#43c08d;--brand-ink:#7fdcb0;--wash:#16241d;--warn:#2a2416;--warn-line:#7a6326}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand-ink)}
+.topbar{position:sticky;top:0;z-index:50;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .in{max-width:1180px;margin:0 auto;padding:8px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.topbar img{height:34px;width:auto}
+.topbar a.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600}
+.topbar nav{display:flex;flex-wrap:wrap;gap:4px 6px;margin-left:auto}
+.topbar nav a{padding:4px 10px;border-radius:999px;text-decoration:none;font-size:14px;border:1px solid transparent}
+.topbar nav a:hover{border-color:var(--line)}
+main{max-width:1040px;margin:0 auto;padding:22px 18px 60px}
+h1{font-size:30px;line-height:1.25;margin:10px 0 4px}
+h2{font-size:22px;margin:0 0 10px}
+h3{font-size:16px;margin:20px 0 8px}
+.sub{color:var(--muted);margin:0 0 14px}
+figure{margin:14px 0}
+figure img,figure object{max-width:100%;height:auto;border-radius:8px;background:#fff}
+figcaption{color:var(--muted);font-size:14px;margin-top:6px}
+.hero img{display:block;margin:0 auto;max-width:900px;width:100%}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 22px 18px;margin:18px 0}
+.note{background:var(--wash);border-left:4px solid var(--brand);border-radius:6px;padding:10px 14px;margin:14px 0}
+.note.warn{background:var(--warn);border-left-color:var(--warn-line)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:12px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.tile .k{color:var(--muted);font-size:13px}.tile .v{font-size:24px;font-weight:650;line-height:1.25;overflow-wrap:anywhere}
+.tile .d{color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:12px 0}
+.pcard{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.pcard:hover{border-color:var(--brand)}
+.pcard strong{color:var(--brand-ink);display:block;margin-bottom:4px}
+.pcard span{font-size:14px;color:var(--muted)}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:6px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+details{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:600}
+.aln{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+.aln img{display:block;min-width:900px;width:100%}
+footer{color:var(--muted);font-size:14px;margin-top:36px}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="in"><a class="brand" href="#top"><img src="assets/mg_logo.png" alt="Medicinal Genomics logo"><span><i>P. cubensis</i> Hillbilly genome</span></a><nav aria-label="Site"><a href="#overview">Overview</a><a href="#assembly">Assembly</a><a href="#karyotype">Karyotype</a><a href="#cluster">Psilocybin cluster</a><a href="#its">ITS barcode</a><a href="#synteny">Synteny &amp; ANI</a><a href="#downloads">Downloads</a></nav></div></header>
+<main id="top">
+<h1><i>Psilocybe cubensis</i> strain Hillbilly — genome assembly</h1>
+<p class="sub">Medicinal Genomics · assembly report generated 29 December 2026</p>
+<figure class="hero"><img src="figures/hero_karyotype.png" alt="Karyotype of the 13 chromosome scaffolds of the Psilocybe cubensis strain Hillbilly assembly, with gaps, telomere repeat arrays, the psilocybin cluster on chr10 and ITS copies on chr13 marked"><figcaption>The 13 chromosome scaffolds of the Hillbilly assembly, drawn to scale. Data plot, not cover artwork: telomere repeat arrays (red), assembly gaps (white), the psilocybin biosynthesis cluster on chr10 (green) and the ITS copies on chr13 (purple).</figcaption></figure>
+
+<section class="card" id="overview">
+<h2>Overview</h2>
+<p>This page reports the genome assembly supplied as <i>Psilocybe cubensis</i> strain Hillbilly. No other provenance was provided with the file, so none is stated here. The assembly contains <strong>54 sequences</strong> totalling <strong>46,006,761 bp</strong>: 13 sequences named <code>chr1</code>–<code>chr13</code> (44,485,820 bp), a mitochondrial sequence <code>chrM</code> (173,722 bp), and 40 unplaced sequences (1,347,219 bp), one of which is named <code>Penvy_contig1</code>.</p>
+<p>The predominant ITS barcode (75 of 79 full-length copies) is identical to the <i>P. cubensis</i> holotype <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315827.1">PQ315827.1</a> and isotype <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315828.1">PQ315828.1</a> (623/623 bp). Genome-wide ANI (skani) is <strong>98.79%</strong> against the <i>P. cubensis</i> “Penis Envy” reference GCF_017499595.1, <strong>95.30%</strong> against the <i>P. ochraceocentrata</i> assembly and <strong>85.91%</strong> against the <i>P. natalensis</i> assembly. The psilocybin biosynthesis genes <i>psiR</i>, <i>psiT1</i>, <i>psiK</i>, <i>psiH</i>, <i>psiT2</i>, <i>psiM</i> and <i>psiD</i> are together on chr10.</p>
+<div class="cards">
+<a class="pcard" href="https://anandamide420.github.io/Psilocybe-natalensis/"><strong><i>P. natalensis</i> genome project</strong><span>Companion genome portal</span></a>
+<a class="pcard" href="https://anandamide420.github.io/Psilocybe-ochraceocentrata-genome/"><strong><i>P. ochraceocentrata</i> assembly report</strong><span>Companion assembly report and synteny page</span></a>
+<a class="pcard" href="https://github.com/anandamide420/Psilocybe-cubensis-Hillbilly"><strong>Source on GitHub</strong><span>This repository, figures and data files</span></a>
+</div>
+</section>
+
+<div class="tiles">
+<div class="tile"><div class="k">Total length</div><div class="v">46.01 Mb</div><div class="d">46,006,761 bp in 54 sequences</div></div>
+<div class="tile"><div class="k">Chromosome scaffolds</div><div class="v">13</div><div class="d">chr1–chr13, 44.49 Mb</div></div>
+<div class="tile"><div class="k">Scaffold N50</div><div class="v">3.32 Mb</div><div class="d">L50 = 6; N90 2.74 Mb (L90 = 12)</div></div>
+<div class="tile"><div class="k">Largest sequence</div><div class="v">4.84 Mb</div><div class="d">chr1, 4,843,551 bp</div></div>
+<div class="tile"><div class="k">GC</div><div class="v">46.11%</div><div class="d">excluding N; chrM 29.91%</div></div>
+<div class="tile"><div class="k">Gap bases</div><div class="v">245,852</div><div class="d">33 N-gaps, all in chr1–chr13</div></div>
+<div class="tile"><div class="k">ITS vs <i>P. cubensis</i> holotype</div><div class="v">100.00%</div><div class="d">623/623 bp, PQ315827.1</div></div>
+<div class="tile"><div class="k">ANI vs Penis Envy reference</div><div class="v">98.79%</div><div class="d">skani 0.4.0</div></div>
+<div class="tile"><div class="k">Telomere ends recovered</div><div class="v">15 of 26</div><div class="d">4 chromosomes with telomeres at both ends</div></div>
+<div class="tile"><div class="k">BUSCO</div><div class="v">Not run</div><div class="d">no gene-content assessment</div></div>
+</div>
+
+<section class="card" id="assembly">
+<h2>Assembly statistics</h2>
+<p>Counts are from the supplied FASTA. Scaffold N50 treats every sequence in the file, including <code>chrM</code> and the unplaced sequences. GC is (G+C)/(A+C+G+T). A telomere end is an array of at least 5 tandem copies of the heptamer TTTAGGG (or its reverse complement CCCTAAA) within 5 kb of a sequence end; the same heptamer is the telomere repeat at the chromosome ends of the Penis Envy reference.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Sequence</th><th>Kind</th><th class="num">Length (bp)</th><th class="num">Gaps</th><th class="num">Gap bases (N)</th><th class="num">GC %</th><th class="num">Telomere units, start / end</th></tr></thead>
+<tbody>
+<tr><td><code>chr1</code></td><td>chromosome scaffold</td><td class=num>4,843,551</td><td class=num>1</td><td class=num>100</td><td class=num>46.27</td><td class=num>17 / 27</td></tr>
+<tr><td><code>chr2</code></td><td>chromosome scaffold</td><td class=num>4,347,248</td><td class=num>4</td><td class=num>400</td><td class=num>46.16</td><td class=num>18 / –</td></tr>
+<tr><td><code>chr3</code></td><td>chromosome scaffold</td><td class=num>3,925,938</td><td class=num>2</td><td class=num>200</td><td class=num>46.25</td><td class=num>23 / –</td></tr>
+<tr><td><code>chr4</code></td><td>chromosome scaffold</td><td class=num>4,149,855</td><td class=num>3</td><td class=num>300</td><td class=num>46.38</td><td class=num>– / –</td></tr>
+<tr><td><code>chr5</code></td><td>chromosome scaffold</td><td class=num>3,637,705</td><td class=num>1</td><td class=num>613</td><td class=num>46.14</td><td class=num>18 / –</td></tr>
+<tr><td><code>chr6</code></td><td>chromosome scaffold</td><td class=num>3,322,449</td><td class=num>1</td><td class=num>100</td><td class=num>46.03</td><td class=num>13 / 6</td></tr>
+<tr><td><code>chr7</code></td><td>chromosome scaffold</td><td class=num>3,205,171</td><td class=num>2</td><td class=num>200</td><td class=num>46.47</td><td class=num>– / 18</td></tr>
+<tr><td><code>chr8</code></td><td>chromosome scaffold</td><td class=num>3,139,736</td><td class=num>4</td><td class=num>400</td><td class=num>46.21</td><td class=num>16 / 21</td></tr>
+<tr><td><code>chr9</code></td><td>chromosome scaffold</td><td class=num>2,876,113</td><td class=num>2</td><td class=num>53,555</td><td class=num>45.79</td><td class=num>– / 12</td></tr>
+<tr><td><code>chr10</code></td><td>chromosome scaffold</td><td class=num>3,060,004</td><td class=num>3</td><td class=num>88,069</td><td class=num>46.49</td><td class=num>– / –</td></tr>
+<tr><td><code>chr11</code></td><td>chromosome scaffold</td><td class=num>2,954,462</td><td class=num>2</td><td class=num>66,561</td><td class=num>46.03</td><td class=num>– / 17</td></tr>
+<tr><td><code>chr12</code></td><td>chromosome scaffold</td><td class=num>2,288,163</td><td class=num>2</td><td class=num>33,709</td><td class=num>45.99</td><td class=num>27 / 29</td></tr>
+<tr><td><code>chr13</code></td><td>chromosome scaffold</td><td class=num>2,735,425</td><td class=num>6</td><td class=num>1,645</td><td class=num>46.06</td><td class=num>25 / –</td></tr>
+<tr><td><code>chrM</code></td><td>mitochondrion</td><td class=num>173,722</td><td class=num>0</td><td class=num>0</td><td class=num>29.91</td><td class=num>–</td></tr>
+<tr><td><code>Penvy_contig1</code></td><td>unplaced</td><td class=num>167,291</td><td class=num>0</td><td class=num>0</td><td class=num>45.58</td><td class=num>–</td></tr>
+<tr><td><code>ptg000032l</code></td><td>unplaced</td><td class=num>71,622</td><td class=num>0</td><td class=num>0</td><td class=num>48.22</td><td class=num>–</td></tr>
+<tr><td><code>ptg000037l</code></td><td>unplaced</td><td class=num>17,382</td><td class=num>0</td><td class=num>0</td><td class=num>46.73</td><td class=num>–</td></tr>
+<tr><td><code>ptg000038l</code></td><td>unplaced</td><td class=num>48,052</td><td class=num>0</td><td class=num>0</td><td class=num>45.06</td><td class=num>–</td></tr>
+<tr><td><code>ptg000039l</code></td><td>unplaced</td><td class=num>25,086</td><td class=num>0</td><td class=num>0</td><td class=num>46.56</td><td class=num>–</td></tr>
+<tr><td><code>ptg000040l</code></td><td>unplaced</td><td class=num>51,835</td><td class=num>0</td><td class=num>0</td><td class=num>48.98</td><td class=num>–</td></tr>
+<tr><td><code>ptg000041l</code></td><td>unplaced</td><td class=num>53,448</td><td class=num>0</td><td class=num>0</td><td class=num>49.24</td><td class=num>–</td></tr>
+<tr><td><code>ptg000042l</code></td><td>unplaced</td><td class=num>23,160</td><td class=num>0</td><td class=num>0</td><td class=num>46.93</td><td class=num>–</td></tr>
+<tr><td><code>ptg000043l</code></td><td>unplaced</td><td class=num>19,132</td><td class=num>0</td><td class=num>0</td><td class=num>46.83</td><td class=num>–</td></tr>
+<tr><td><code>ptg000044l</code></td><td>unplaced</td><td class=num>68,250</td><td class=num>0</td><td class=num>0</td><td class=num>48.97</td><td class=num>–</td></tr>
+<tr><td><code>ptg000045l</code></td><td>unplaced</td><td class=num>68,617</td><td class=num>0</td><td class=num>0</td><td class=num>49.11</td><td class=num>–</td></tr>
+<tr><td><code>ptg000048l</code></td><td>unplaced</td><td class=num>27,186</td><td class=num>0</td><td class=num>0</td><td class=num>46.76</td><td class=num>–</td></tr>
+<tr><td><code>ptg000049l</code></td><td>unplaced</td><td class=num>21,915</td><td class=num>0</td><td class=num>0</td><td class=num>47.04</td><td class=num>–</td></tr>
+<tr><td><code>ptg000050l</code></td><td>unplaced</td><td class=num>21,582</td><td class=num>0</td><td class=num>0</td><td class=num>47.02</td><td class=num>–</td></tr>
+<tr><td><code>ptg000052l</code></td><td>unplaced</td><td class=num>26,428</td><td class=num>0</td><td class=num>0</td><td class=num>46.71</td><td class=num>–</td></tr>
+<tr><td><code>ptg000053l</code></td><td>unplaced</td><td class=num>25,203</td><td class=num>0</td><td class=num>0</td><td class=num>45.99</td><td class=num>–</td></tr>
+<tr><td><code>ptg000054l</code></td><td>unplaced</td><td class=num>30,489</td><td class=num>0</td><td class=num>0</td><td class=num>46.80</td><td class=num>–</td></tr>
+<tr><td><code>ptg000055l</code></td><td>unplaced</td><td class=num>91,679</td><td class=num>0</td><td class=num>0</td><td class=num>46.83</td><td class=num>–</td></tr>
+<tr><td><code>ptg000056l</code></td><td>unplaced</td><td class=num>27,376</td><td class=num>0</td><td class=num>0</td><td class=num>46.84</td><td class=num>–</td></tr>
+<tr><td><code>ptg000057l</code></td><td>unplaced</td><td class=num>32,204</td><td class=num>0</td><td class=num>0</td><td class=num>46.71</td><td class=num>–</td></tr>
+<tr><td><code>ptg000059l</code></td><td>unplaced</td><td class=num>16,836</td><td class=num>0</td><td class=num>0</td><td class=num>46.64</td><td class=num>–</td></tr>
+<tr><td><code>ptg000060l</code></td><td>unplaced</td><td class=num>18,333</td><td class=num>0</td><td class=num>0</td><td class=num>46.86</td><td class=num>–</td></tr>
+<tr><td><code>ptg000061l</code></td><td>unplaced</td><td class=num>34,970</td><td class=num>0</td><td class=num>0</td><td class=num>46.76</td><td class=num>–</td></tr>
+<tr><td><code>ptg000062l</code></td><td>unplaced</td><td class=num>28,112</td><td class=num>0</td><td class=num>0</td><td class=num>46.76</td><td class=num>–</td></tr>
+<tr><td><code>ptg000063l</code></td><td>unplaced</td><td class=num>18,496</td><td class=num>0</td><td class=num>0</td><td class=num>26.30</td><td class=num>–</td></tr>
+<tr><td><code>ptg000064l</code></td><td>unplaced</td><td class=num>51,496</td><td class=num>0</td><td class=num>0</td><td class=num>46.93</td><td class=num>–</td></tr>
+<tr><td><code>ptg000065l</code></td><td>unplaced</td><td class=num>27,831</td><td class=num>0</td><td class=num>0</td><td class=num>46.72</td><td class=num>–</td></tr>
+<tr><td><code>ptg000066l</code></td><td>unplaced</td><td class=num>14,122</td><td class=num>0</td><td class=num>0</td><td class=num>46.53</td><td class=num>–</td></tr>
+<tr><td><code>ptg000067l</code></td><td>unplaced</td><td class=num>20,101</td><td class=num>0</td><td class=num>0</td><td class=num>46.79</td><td class=num>–</td></tr>
+<tr><td><code>ptg000068l</code></td><td>unplaced</td><td class=num>18,727</td><td class=num>0</td><td class=num>0</td><td class=num>46.60</td><td class=num>–</td></tr>
+<tr><td><code>ptg000069l</code></td><td>unplaced</td><td class=num>21,033</td><td class=num>0</td><td class=num>0</td><td class=num>22.56</td><td class=num>–</td></tr>
+<tr><td><code>ptg000070l</code></td><td>unplaced</td><td class=num>22,088</td><td class=num>0</td><td class=num>0</td><td class=num>45.48</td><td class=num>–</td></tr>
+<tr><td><code>ptg000071l</code></td><td>unplaced</td><td class=num>26,114</td><td class=num>0</td><td class=num>0</td><td class=num>28.88</td><td class=num>–</td></tr>
+<tr><td><code>ptg000073l</code></td><td>unplaced</td><td class=num>23,828</td><td class=num>0</td><td class=num>0</td><td class=num>46.67</td><td class=num>–</td></tr>
+<tr><td><code>ptg000074l</code></td><td>unplaced</td><td class=num>12,257</td><td class=num>0</td><td class=num>0</td><td class=num>47.08</td><td class=num>–</td></tr>
+<tr><td><code>ptg000075l</code></td><td>unplaced</td><td class=num>21,978</td><td class=num>0</td><td class=num>0</td><td class=num>46.83</td><td class=num>–</td></tr>
+<tr><td><code>ptg000076l</code></td><td>unplaced</td><td class=num>8,630</td><td class=num>0</td><td class=num>0</td><td class=num>46.74</td><td class=num>–</td></tr>
+<tr><td><code>ptg000077l</code></td><td>unplaced</td><td class=num>11,862</td><td class=num>0</td><td class=num>0</td><td class=num>46.41</td><td class=num>–</td></tr>
+<tr><td><code>ptg000078l</code></td><td>unplaced</td><td class=num>15,360</td><td class=num>0</td><td class=num>0</td><td class=num>32.36</td><td class=num>–</td></tr>
+<tr><td><code>ptg000079l</code></td><td>unplaced</td><td class=num>17,108</td><td class=num>0</td><td class=num>0</td><td class=num>31.16</td><td class=num>–</td></tr>
+</tbody></table></div>
+<p class="sub" style="margin-top:10px">Telomere units are the longest tandem array found within 5 kb of that end; “–” means fewer than 5 units, or not assessed (chrM and unplaced sequences). Both ends: chr1, chr6, chr8, chr12. One end: chr2, chr3, chr5, chr7, chr9, chr11, chr13. Neither end: chr4, chr10. The unplaced sequence <code>Penvy_contig1</code> also has a telomere array at its start (18 units).</p>
+<p>Read-level QC (yield, read N50, read quality), BUSCO, gene annotation and contamination screening were <strong>not available</strong>: only the assembly FASTA was provided, and BUSCO was not run.</p>
+</section>
+
+<section class="card" id="karyotype">
+<h2>Karyotype</h2>
+<figure><img src="figures/karyotype_hillbilly.png" alt="Karyotype plot of Hillbilly chromosome scaffolds chr1 to chr13"><figcaption>Chromosome scaffolds drawn to scale from the start of each sequence (top). White bands are N-gaps; the large gaps are in chr9 (53,455 bp), chr10 (87,869 bp), chr11 (66,461 bp) and chr12 (20,228 bp and 13,481 bp). Most other gaps are exactly 100 bp.</figcaption></figure>
+</section>
+
+<section class="card" id="cluster">
+<h2>Psilocybin biosynthesis cluster</h2>
+<p>Reference gene sequences from the <i>P. cubensis</i> Penis Envy reference (chromosome 10, NC_063008.1) were aligned to the Hillbilly assembly with minimap2. All seven loci land together on Hillbilly <strong>chr10</strong>, spanning <strong>1,566,420–1,588,192</strong>, in the same order as in the reference. <i>psiK</i> was located with the UniProt protein P0DPA8, because the reference annotation joins <i>psiK</i> to the <i>psiT1</i> gene model.</p>
+<figure><img src="figures/psilocybin_cluster_chr10.png" alt="Map of the psilocybin cluster genes psiR, psiT1, psiK, psiH, psiT2, psiM and psiD on Hillbilly chr10"><figcaption>Gene positions on chr10. Percentages under the genes are nucleotide identity to the reference gene span (minimap2 matches / alignment block length). <i>psiT1</i> is drawn over the span of its protein alignment and has no separate nucleotide identity.</figcaption></figure>
+<div class="tablewrap"><table>
+<thead><tr><th>Gene</th><th>Reference locus (NC_063008.1)</th><th>Hillbilly chr10</th><th>Strand</th><th class="num">Nucleotide identity</th></tr></thead>
+<tbody>
+<tr><td><i>psiR</i></td><td>1,655,697–1,657,252</td><td>1,566,420–1,567,976</td><td>−</td><td class="num">100.00%</td></tr>
+<tr><td><i>psiT1</i></td><td>protein span 1,664,245–1,665,024</td><td>protein span 1,574,557–1,575,735</td><td>+</td><td class="num">not computed</td></tr>
+<tr><td><i>psiK</i></td><td>1,666,043–1,667,191</td><td>1,576,753–1,577,902</td><td>+</td><td class="num">99.91%</td></tr>
+<tr><td><i>psiH</i></td><td>1,667,511–1,669,282</td><td>1,578,221–1,579,993</td><td>+</td><td class="num">99.89%</td></tr>
+<tr><td><i>psiT2</i></td><td>1,670,366–1,672,379</td><td>1,580,942–1,582,956</td><td>−</td><td class="num">100.00%</td></tr>
+<tr><td><i>psiM</i></td><td>1,673,493–1,675,081</td><td>1,584,069–1,585,657</td><td>−</td><td class="num">99.56%</td></tr>
+<tr><td><i>psiD</i></td><td>1,676,182–1,677,607</td><td>1,586,766–1,588,192</td><td>−</td><td class="num">99.65%</td></tr>
+</tbody></table></div>
+<p class="sub">Strands are the reference gene strands; each gene span aligned to Hillbilly chr10 in the forward orientation, so the strands are unchanged. Coordinates are 1-based, inclusive, and are alignment spans of the reference gene or protein, not re-annotated gene models.</p>
+</section>
+
+<section class="card" id="its" aria-labelledby="its-title">
+<h2 id="its-title">ITS barcode</h2>
+<p>The assembly contains <strong>82</strong> copies of the 5.8S marker motif. <strong>79</strong> are full-length ITS1–5.8S–ITS2 copies bounded by the same ends as the <i>P. cubensis</i> holotype barcode, and 3 are cut off at contig ends. Of the 79 full-length copies, <strong>75</strong> are one 623 bp sequence. The other four copies are single variants (621, 621, 622 and 625 bp), each 99.52–99.68% identical to that predominant sequence.</p>
+<p>The predominant 623 bp sequence is an exact match to the <i>P. cubensis</i> holotype <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315827.1">PQ315827.1</a> and isotype <a href="https://www.ncbi.nlm.nih.gov/nuccore/PQ315828.1">PQ315828.1</a> (<strong>100.00%</strong>, 623/623 bp). Seven of the copies are on chr13 (2,669,825–2,732,395); the rest are on unplaced sequences.</p>
+<div class="tiles">
+<div class="tile"><div class="k"><i>P. cubensis</i> holotype PQ315827.1</div><div class="v">100.00%</div><div class="d">623/623 bp identical</div></div>
+<div class="tile"><div class="k">vs <i>P. ochraceocentrata</i> assembly ITS</div><div class="v">99.04%</div><div class="d">617/623 columns; 6 SNPs, 0 indels</div></div>
+<div class="tile"><div class="k">vs <i>P. natalensis</i> assembly ITS</div><div class="v">97.12%</div><div class="d">607/625 columns; 13 SNPs, 5 indel columns</div></div>
+<div class="tile"><div class="k">Genome-wide ANI vs Penis Envy</div><div class="v">98.79%</div><div class="d">skani</div></div>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>Comparison</th><th class="num">Full ITS</th><th class="num">ITS1</th><th class="num">5.8S</th><th class="num">ITS2</th></tr></thead>
+<tbody>
+<tr><td><i>P. cubensis</i> holotype PQ315827.1</td><td class="num">100.00%</td><td class="num">100.00%</td><td class="num">100.00%</td><td class="num">100.00%</td></tr>
+<tr><td><i>P. ochraceocentrata</i> assembly (623 bp)</td><td class="num">99.04%</td><td class="num">98.33%</td><td class="num">100.00%</td><td class="num">99.12%</td></tr>
+<tr><td><i>P. ochraceocentrata</i> voucher PQ315826.1</td><td class="num">99.04%</td><td class="num">98.33%</td><td class="num">100.00%</td><td class="num">99.12%</td></tr>
+<tr><td><i>P. natalensis</i> assembly (622 bp)</td><td class="num">97.12%</td><td class="num">95.87%</td><td class="num">100.00%</td><td class="num">96.46%</td></tr>
+<tr><td><i>P. natalensis</i> holotype PQ315829.1</td><td class="num">96.96%</td><td class="num">95.45%</td><td class="num">100.00%</td><td class="num">96.46%</td></tr>
+</tbody></table></div>
+<p class="sub">Identity is matching columns divided by alignment columns, including indel columns, the same definition used on the <i>P. ochraceocentrata</i> page. ITS1, 5.8S and ITS2 boundaries are the ones used there (Hillbilly ITS1 1–240, 5.8S 241–397, ITS2 398–623).</p>
+<h3>Public GenBank records labelled “cultivar HillBilly”</h3>
+<p>Two GenBank records are labelled <i>P. cubensis</i> cultivar HillBilly. They are separate public records; nothing provided with this assembly says they come from the same material.</p>
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/nuccore/OQ718974.1">OQ718974.1</a> is identical to this assembly’s predominant ITS across the 610 bp it shares (assembly positions 14–623).</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/nuccore/OQ860780.1">OQ860780.1</a> matches across most of the ITS but differs near the 3′ end: in the alignment, assembly positions 618–623 are <code>TTGACCT</code> and the record reads <code>TTGACCTC</code> over the same stretch, which is two indel columns.</li>
+</ul>
+<figure class="aln"><img src="figures/its_alignment.svg" alt="Alignment of the Hillbilly ITS with the P. cubensis holotype, P. ochraceocentrata and P. natalensis ITS sequences; differences from Hillbilly are highlighted"><figcaption>ITS alignment. Highlighted bases differ from the Hillbilly sequence. Scroll sideways on a small screen.</figcaption></figure>
+</section>
+
+<section class="card" id="synteny">
+<h2>Synteny and ANI</h2>
+<p>Whole-genome alignments were made with minimap2 2.28. Genome-wide ANI is from skani 0.4.0 (<code>skani dist</code>), the same tool and version used for the 85.95% ANI reported between <i>P. natalensis</i> and <i>P. ochraceocentrata</i>.</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Comparison</th><th class="num">ANI</th><th class="num">Aligned fraction, Hillbilly</th><th class="num">Aligned fraction, other</th></tr></thead>
+<tbody>
+<tr><td><i>P. cubensis</i> Penis Envy reference GCF_017499595.1</td><td class="num">98.79%</td><td class="num">84.35%</td><td class="num">83.31%</td></tr>
+<tr><td><i>P. ochraceocentrata</i> scaffolds</td><td class="num">95.30%</td><td class="num">70.57%</td><td class="num">69.00%</td></tr>
+<tr><td><i>P. natalensis</i> purged contigs</td><td class="num">85.91%</td><td class="num">29.62%</td><td class="num">25.10%</td></tr>
+</tbody></table></div>
+<figure><img src="figures/synteny_hillbilly_vs_penvy.png" alt="Dot plot of Hillbilly against the P. cubensis Penis Envy reference"><figcaption>Hillbilly (x) against the <i>P. cubensis</i> Penis Envy reference (y), minimap2 <code>-x asm5</code>, primary alignments of at least 5 kb and MAPQ ≥ 10. Chromosome numbers correspond one to one. Blue: same orientation; orange: inverted.</figcaption></figure>
+<figure><img src="figures/synteny_hillbilly_vs_ochra.png" alt="Dot plot of Hillbilly against P. ochraceocentrata scaffolds"><figcaption>Hillbilly against <i>P. ochraceocentrata</i> scaffolds, minimap2 <code>-x asm10</code>, primary alignments of at least 2 kb and MAPQ ≥ 5. Hillbilly chr6 aligns partly to <i>P. ochraceocentrata</i> chr6 and partly to its chr13 (about 1.33 Mb and 1.20 Mb of aligned span on Hillbilly chr6).</figcaption></figure>
+<figure><img src="figures/synteny_hillbilly_vs_natalensis.png" alt="Dot plot of Hillbilly against P. natalensis contigs"><figcaption>Hillbilly against <i>P. natalensis</i> purged contigs, minimap2 <code>-x asm20</code>, primary alignments of at least 2 kb. The <i>P. natalensis</i> assembly is contig-level, so its contigs are grouped on the y axis by the Hillbilly chromosome they match best and ordered along it.</figcaption></figure>
+<p>Against the Penis Envy reference, each Hillbilly chromosome scaffold aligns mostly to the reference chromosome of the same number (81.6–98.2% of the aligned span on that chromosome). On chr4, 409 kb of the aligned span is inverted relative to the reference; smaller inverted blocks are listed in the alignment files.</p>
+</section>
+
+<section class="card" id="downloads">
+<h2>Downloads</h2>
+<div class="tablewrap"><table>
+<thead><tr><th>File</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td><a href="data/Psilocybe_cubensis_Hillbilly.fasta.gz">Psilocybe_cubensis_Hillbilly.fasta.gz</a></td><td>Assembly FASTA, gzip-compressed (12.4 MB; uncompressed 46,007,386 bytes). SHA-256 of the uncompressed FASTA: <code>2f88944142cba3a137cf5ab1cf01f37013898567fda79778077bf29e7fdb295d</code></td></tr>
+<tr><td><a href="data/hillbilly_sequence_table.tsv">hillbilly_sequence_table.tsv</a></td><td>Per-sequence length, gaps, GC and telomere arrays</td></tr>
+<tr><td><a href="data/hillbilly_assembly_stats.tsv">hillbilly_assembly_stats.tsv</a></td><td>Assembly summary statistics</td></tr>
+<tr><td><a href="data/hillbilly_ITS_and_references.fasta">hillbilly_ITS_and_references.fasta</a></td><td>Predominant Hillbilly ITS, minor ITS copies, and reference ITS sequences</td></tr>
+<tr><td><a href="data/hillbilly_ITS_alignment.fasta">hillbilly_ITS_alignment.fasta</a></td><td>ITS alignment shown above</td></tr>
+<tr><td><a href="data/hillbilly_ITS_copies.tsv">hillbilly_ITS_copies.tsv</a></td><td>Coordinates of each ITS copy</td></tr>
+<tr><td><a href="SHA256SUMS.txt">SHA256SUMS.txt</a></td><td>Checksums of the data files</td></tr>
+</tbody></table></div>
+<p class="sub">The assembly can also be deposited on Zenodo later; no Zenodo record exists yet.</p>
+</section>
+
+<section class="card" id="methods">
+<h2>Methods</h2>
+<ul>
+<li>Assembly statistics, gaps, GC and telomere arrays were counted directly from the FASTA.</li>
+<li>ITS copies were found with the 5.8S motif <code>GCATCGATGAAGAACGCAGC</code> and trimmed to the start and end of PQ315827.1. Pairwise identities use global alignment (match 2, mismatch −3, gap open −5, gap extend −2).</li>
+<li>Psilocybin cluster loci were placed by aligning reference gene spans (minimap2 <code>-x asm5</code>) and, for <i>psiK</i> and <i>psiT1</i>, by protein search (DIAMOND blastx 2.1.11) with UniProt P0DPA8 and A0A286LF00.</li>
+<li>Synteny: minimap2 2.28. ANI: skani 0.4.0.</li>
+<li>Reference assemblies: <i>P. cubensis</i> Penis Envy GCF_017499595.1 (strain MGC-MH-2018) from NCBI; <i>P. ochraceocentrata</i> scaffolds and <i>P. natalensis</i> purged contigs from the companion repositories.</li>
+</ul>
+</section>
+
+<footer>Static GitHub Pages report for the <i>Psilocybe cubensis</i> strain Hillbilly assembly. <a href="https://github.com/anandamide420/Psilocybe-cubensis-Hillbilly">Source on GitHub</a> · <a href="https://anandamide420.github.io/Psilocybe-natalensis/"><i>P. natalensis</i></a> · <a href="https://anandamide420.github.io/Psilocybe-ochraceocentrata-genome/"><i>P. ochraceocentrata</i></a></footer>
+</main>
+</body>
+</html>
