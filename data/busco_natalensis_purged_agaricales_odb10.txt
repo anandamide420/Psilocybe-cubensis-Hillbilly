@@ -1,0 +1,30 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: agaricales_odb10 (Creation date: 2024-01-08, number of genomes: 25, number of BUSCOs: 3870)
+# Summarized benchmarking in BUSCO notation for file /workspace/hillbilly/busco/inputs/natalensis_purged.fa
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:98.5%[S:94.9%,D:3.6%],F:0.1%,M:1.4%,n:3870,E:19.5%	   
+	3812	Complete BUSCOs (C)	(of which 742 contain internal stop codons)		   
+	3672	Complete and single-copy BUSCOs (S)	   
+	140	Complete and duplicated BUSCOs (D)	   
+	5	Fragmented BUSCOs (F)			   
+	53	Missing BUSCOs (M)			   
+	3870	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	560	Number of scaffolds
+	560	Number of contigs
+	54305557	Total length
+	0.000%	Percent gaps
+	226 kbp	Scaffold N50
+	226 kbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	miniprot_index: 0.18-r281
+	miniprot_align: 0.18-r281

@@ -17,7 +17,16 @@ The page follows the layout of the [*P. natalensis*](https://anandamide420.githu
 - skani ANI 98.79% vs *P. cubensis* Penis Envy reference GCF_017499595.1, 95.30% vs *P. ochraceocentrata*, 85.91% vs *P. natalensis*
 - Psilocybin cluster (*psiR*, *psiT1*, *psiK*, *psiH*, *psiT2*, *psiM*, *psiD*) on chr10, 1,566,420–1,588,192
 
-BUSCO, read QC and annotation were not run or not available, because only the assembly FASTA was supplied.
+BUSCO 6.0.0 (genome mode, miniprot, odb10 datasets created 2024-01-08):
+
+- Hillbilly, agaricales_odb10: C:99.0%[S:98.4%,D:0.6%],F:0.0%,M:0.9%,n:3870
+- Hillbilly, basidiomycota_odb10: C:99.4%[S:98.6%,D:0.9%],F:0.1%,M:0.5%,n:1764
+- Hillbilly, fungi_odb10: C:99.5%[S:98.9%,D:0.5%],F:0.0%,M:0.5%,n:758
+- *P. cubensis* Penis Envy reference, agaricales_odb10: C:99.0%[S:97.8%,D:1.3%],F:0.0%,M:1.0%,n:3870
+- *P. ochraceocentrata* scaffolds, agaricales_odb10: C:98.9%[S:98.5%,D:0.5%],F:0.0%,M:1.0%,n:3870
+- *P. natalensis* purged contigs, agaricales_odb10: C:98.5%[S:94.9%,D:3.6%],F:0.1%,M:1.4%,n:3870
+
+Read QC and annotation were not available, because only the assembly FASTA was supplied.
 
 ## Files
 
@@ -28,7 +37,8 @@ BUSCO, read QC and annotation were not run or not available, because only the as
 | `data/hillbilly_sequence_table.tsv` | Per-sequence length, gaps, GC, telomeres |
 | `data/hillbilly_assembly_stats.tsv` | Assembly summary |
 | `data/hillbilly_ITS_*.fasta`, `data/hillbilly_ITS_copies.tsv` | ITS sequences, alignment and copy coordinates |
-| `figures/` | Karyotype, cluster map, ITS alignment, synteny dot plots |
+| `data/busco_*.txt` | BUSCO 6.0.0 short summaries |
+| `figures/` | Karyotype, cluster map, ITS alignment, synteny dot plots, BUSCO bar plot |
 | `SHA256SUMS.txt` | Checksums of `data/` |
 
 No provenance beyond “Psilocybe cubensis strain Hillbilly” was provided with the assembly.

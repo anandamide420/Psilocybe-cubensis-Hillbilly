@@ -1,0 +1,30 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: basidiomycota_odb10 (Creation date: 2024-01-08, number of genomes: 133, number of BUSCOs: 1764)
+# Summarized benchmarking in BUSCO notation for file /workspace/hillbilly/busco/inputs/hillbilly.fa
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:99.4%[S:98.6%,D:0.9%],F:0.1%,M:0.5%,n:1764,E:17.6%	   
+	1754	Complete BUSCOs (C)	(of which 309 contain internal stop codons)		   
+	1739	Complete and single-copy BUSCOs (S)	   
+	15	Complete and duplicated BUSCOs (D)	   
+	1	Fragmented BUSCOs (F)			   
+	9	Missing BUSCOs (M)			   
+	1764	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	54	Number of scaffolds
+	87	Number of contigs
+	46006761	Total length
+	0.534%	Percent gaps
+	3 Mbp	Scaffold N50
+	1 Mbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	miniprot_index: 0.18-r281
+	miniprot_align: 0.18-r281

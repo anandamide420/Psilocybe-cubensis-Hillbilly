@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="1100" height="470" fill="#ffffff"/>
+<text x="20" y="30" font-size="19" font-weight="600" fill="#16211b">BUSCO completeness, genome mode (BUSCO 6.0.0, odb10, miniprot)</text>
+<rect x="330" y="46" width="16" height="14" fill="#56B4E9"/>
+<text x="351" y="58" font-size="13" fill="#16211b">Complete, single-copy (S)</text>
+<rect x="550.0" y="46" width="16" height="14" fill="#3492C7"/>
+<text x="571.0" y="58" font-size="13" fill="#16211b">Complete, duplicated (D)</text>
+<rect x="762.8" y="46" width="16" height="14" fill="#F0E442"/>
+<text x="783.8" y="58" font-size="13" fill="#16211b">Fragmented (F)</text>
+<rect x="903.5999999999999" y="46" width="16" height="14" fill="#F04442"/>
+<text x="924.5999999999999" y="58" font-size="13" fill="#16211b">Missing (M)</text>
+<line x1="330.00" y1="72" x2="330.00" y2="398" stroke="#00000022"/>
+<text x="330.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">0%</text>
+<line x1="466.00" y1="72" x2="466.00" y2="398" stroke="#00000022"/>
+<text x="466.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">20%</text>
+<line x1="602.00" y1="72" x2="602.00" y2="398" stroke="#00000022"/>
+<text x="602.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">40%</text>
+<line x1="738.00" y1="72" x2="738.00" y2="398" stroke="#00000022"/>
+<text x="738.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">60%</text>
+<line x1="874.00" y1="72" x2="874.00" y2="398" stroke="#00000022"/>
+<text x="874.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">80%</text>
+<line x1="1010.00" y1="72" x2="1010.00" y2="398" stroke="#00000022"/>
+<text x="1010.00" y="416" font-size="12" text-anchor="middle" fill="#5c6b62">100%</text>
+<text x="670.0" y="436" font-size="13" text-anchor="middle" fill="#16211b">Percent of BUSCO groups</text>
+<text x="318" y="93" font-size="14" text-anchor="end" fill="#16211b">Hillbilly</text>
+<text x="318" y="109" font-size="12" text-anchor="end" fill="#5c6b62">agaricales_odb10 (n = 3,870)</text>
+<rect x="330.00" y="78" width="669.11" height="34" fill="#56B4E9"/>
+<text x="664.55" y="100" font-size="13" text-anchor="middle" fill="#16211b">98.4%</text>
+<rect x="999.11" y="78" width="4.39" height="34" fill="#3492C7"/>
+<rect x="1003.50" y="78" width="0.18" height="34" fill="#F0E442"/>
+<rect x="1003.67" y="78" width="6.33" height="34" fill="#F04442"/>
+<text x="1018" y="100" font-size="13" fill="#16211b">C:99.0%</text>
+<text x="318" y="149" font-size="14" text-anchor="end" fill="#16211b">Hillbilly</text>
+<text x="318" y="165" font-size="12" text-anchor="end" fill="#5c6b62">basidiomycota_odb10 (n = 1,764)</text>
+<rect x="330.00" y="134" width="670.36" height="34" fill="#56B4E9"/>
+<text x="665.18" y="156" font-size="13" text-anchor="middle" fill="#16211b">98.6%</text>
+<rect x="1000.36" y="134" width="5.78" height="34" fill="#3492C7"/>
+<rect x="1006.15" y="134" width="0.39" height="34" fill="#F0E442"/>
+<rect x="1006.53" y="134" width="3.47" height="34" fill="#F04442"/>
+<text x="1018" y="156" font-size="13" fill="#16211b">C:99.4%</text>
+<text x="318" y="205" font-size="14" text-anchor="end" fill="#16211b">Hillbilly</text>
+<text x="318" y="221" font-size="12" text-anchor="end" fill="#5c6b62">fungi_odb10 (n = 758)</text>
+<rect x="330.00" y="190" width="672.82" height="34" fill="#56B4E9"/>
+<text x="666.41" y="212" font-size="13" text-anchor="middle" fill="#16211b">98.9%</text>
+<rect x="1002.82" y="190" width="3.59" height="34" fill="#3492C7"/>
+<rect x="1006.41" y="190" width="0.00" height="34" fill="#F0E442"/>
+<rect x="1006.41" y="190" width="3.59" height="34" fill="#F04442"/>
+<text x="1018" y="212" font-size="13" fill="#16211b">C:99.5%</text>
+<line x1="20" y1="233.0" x2="1080" y2="233.0" stroke="#e1e6e1"/>
+<text x="318" y="261" font-size="14" text-anchor="end" fill="#16211b" font-style="italic">P. cubensis Penis Envy reference</text>
+<text x="318" y="277" font-size="12" text-anchor="end" fill="#5c6b62">agaricales_odb10 (n = 3,870)</text>
+<rect x="330.00" y="246" width="664.71" height="34" fill="#56B4E9"/>
+<text x="662.36" y="268" font-size="13" text-anchor="middle" fill="#16211b">97.8%</text>
+<rect x="994.71" y="246" width="8.79" height="34" fill="#3492C7"/>
+<rect x="1003.50" y="246" width="0.00" height="34" fill="#F0E442"/>
+<rect x="1003.50" y="246" width="6.50" height="34" fill="#F04442"/>
+<text x="1018" y="268" font-size="13" fill="#16211b">C:99.0%</text>
+<text x="318" y="317" font-size="14" text-anchor="end" fill="#16211b" font-style="italic">P. ochraceocentrata scaffolds</text>
+<text x="318" y="333" font-size="12" text-anchor="end" fill="#5c6b62">agaricales_odb10 (n = 3,870)</text>
+<rect x="330.00" y="302" width="669.63" height="34" fill="#56B4E9"/>
+<text x="664.82" y="324" font-size="13" text-anchor="middle" fill="#16211b">98.5%</text>
+<rect x="999.63" y="302" width="3.16" height="34" fill="#3492C7"/>
+<rect x="1002.80" y="302" width="0.18" height="34" fill="#F0E442"/>
+<rect x="1002.97" y="302" width="7.03" height="34" fill="#F04442"/>
+<text x="1018" y="324" font-size="13" fill="#16211b">C:98.9%</text>
+<text x="318" y="373" font-size="14" text-anchor="end" fill="#16211b" font-style="italic">P. natalensis purged contigs</text>
+<text x="318" y="389" font-size="12" text-anchor="end" fill="#5c6b62">agaricales_odb10 (n = 3,870)</text>
+<rect x="330.00" y="358" width="645.21" height="34" fill="#56B4E9"/>
+<text x="652.60" y="380" font-size="13" text-anchor="middle" fill="#16211b">94.9%</text>
+<rect x="975.21" y="358" width="24.60" height="34" fill="#3492C7"/>
+<rect x="999.81" y="358" width="0.88" height="34" fill="#F0E442"/>
+<rect x="1000.69" y="358" width="9.31" height="34" fill="#F04442"/>
+<text x="1018" y="380" font-size="13" fill="#16211b">C:98.5%</text>
+</svg>

@@ -1,0 +1,30 @@
+# BUSCO version is: 6.0.0 
+# The lineage dataset is: agaricales_odb10 (Creation date: 2024-01-08, number of genomes: 25, number of BUSCOs: 3870)
+# Summarized benchmarking in BUSCO notation for file /workspace/hillbilly/busco/inputs/ochra_scaffolds.fa
+# BUSCO was run in mode: euk_genome_min
+# Gene predictor used: miniprot
+
+	***** Results: *****
+
+	C:98.9%[S:98.5%,D:0.5%],F:0.0%,M:1.0%,n:3870,E:20.3%	   
+	3829	Complete BUSCOs (C)	(of which 777 contain internal stop codons)		   
+	3811	Complete and single-copy BUSCOs (S)	   
+	18	Complete and duplicated BUSCOs (D)	   
+	1	Fragmented BUSCOs (F)			   
+	40	Missing BUSCOs (M)			   
+	3870	Total BUSCO groups searched		   
+
+Assembly Statistics:
+	315	Number of scaffolds
+	335	Number of contigs
+	47054431	Total length
+	0.009%	Percent gaps
+	3 Mbp	Scaffold N50
+	3 Mbp	Contigs N50
+
+
+Dependencies and versions:
+	hmmsearch: 3.4
+	bbtools: None
+	miniprot_index: 0.18-r281
+	miniprot_align: 0.18-r281
